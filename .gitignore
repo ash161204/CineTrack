@@ -1,0 +1,5 @@
+node_modules/
+coverage/
+/config/production.json
+logs/*.log
+!logs/.gitkeep

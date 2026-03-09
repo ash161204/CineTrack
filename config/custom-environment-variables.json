@@ -1,0 +1,6 @@
+{
+  "db": {
+    "host": "MONGODB_URI"
+  },
+  "jwtPrivateKey": "cinetrack_jwtPrivateKey"
+}

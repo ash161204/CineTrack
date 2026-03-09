@@ -1,0 +1,6 @@
+{
+  "db": {
+    "host": "mongodb://localhost/test_cinetrack"
+  },
+  "jwtPrivateKey": "a-string-secret-at-least-256-bits-long"
+}
